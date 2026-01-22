@@ -1,17 +1,4 @@
-"""
-🏦 BANK MANAGEMENT SYSTEM
-📋 MENU OPERATIONS (Only Operations)
-1️⃣ Create Account
-2️⃣ Display All Accounts
-3️⃣ Search Account by Account Number
-4️⃣ Deposit Money
-5️⃣ Withdraw Money
-6️⃣ Check Balance
-7️⃣ Update Account Details
-8️⃣ Delete Account
-9️⃣ Count Total Accounts
-🔟 Exit
-"""
+#BANK MANAGEMENT SYSTEM
 bank = {} # to store the key value pairs key = ['ac_no'] : value : user details
 print(".........WELCOME TO BANK MANAGEMENT SYSTEM.........")
 def create_account():
@@ -189,3 +176,4 @@ main()
 
         
         
+
